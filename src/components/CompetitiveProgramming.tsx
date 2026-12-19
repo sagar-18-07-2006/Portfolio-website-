@@ -1,5 +1,4 @@
 import { ArrowUpRight } from 'lucide-react';
-import { SITE_CONFIG } from '../data/portfolioData';
 
 const METRICS = [
   {

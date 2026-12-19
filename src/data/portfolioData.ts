@@ -47,11 +47,10 @@ export const SITE_CONFIG = {
   graduation: '2028',
   yearOfStudy: 'Third-year undergraduate',
   githubUrl: 'https://github.com/sagar-18-07-2006',
-  // Editable placeholders — replace with verified URLs before publishing
   linkedinUrl: 'https://www.linkedin.com/in/sagar-maheshwari-27665b335/',
   linkedinVerified: true,
   contactEmail: 'sagarmaheshwari650@gmail.com',
-  emailVerified: true, // Found in existing LICENSE.md; confirm preferred public contact address
+  emailVerified: true,
 };
 
 export const TIMELINE_MILESTONES: TimelineMilestone[] = [
@@ -99,7 +98,7 @@ export const TIMELINE_MILESTONES: TimelineMilestone[] = [
     summary:
       'Structured practice in data structures, graph/DP reasoning, and timed contest execution.',
     details: [
-      'LeetCode rating: 1809 (~320 problems solved, subject to live profile sync).',
+      'LeetCode rating: 1809 (~320 problems solved; ~440 combined across LeetCode & Codeforces).',
       'Codeforces rating: 1335.',
       'Focused on complexity trade-offs, edge cases, and clean implementation under constraints.',
     ],
@@ -338,7 +337,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       { name: 'Git', status: 'verified' },
       { name: 'GitHub', status: 'verified' },
       { name: 'Linux', status: 'verified' },
-      { name: 'Docker', status: 'editable' },
+      { name: 'Docker', status: 'verified' },
       { name: 'Swagger', status: 'verified' },
     ],
   },
