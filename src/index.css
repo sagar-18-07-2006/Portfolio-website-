@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    background-color: #11110f;
+    color: #f0efe9;
+  }
+
+  body {
+    font-family: 'Manrope', system-ui, sans-serif;
+    background-image:
+      radial-gradient(circle at 82% 8%, rgba(200, 125, 75, 0.08), transparent 42%),
+      radial-gradient(circle at 14% 52%, rgba(212, 169, 106, 0.05), transparent 38%);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: rgba(200, 125, 75, 0.28);
+    color: #f0efe9;
+  }
+}
+
+/* Subtle paper/grain texture overlay */
+.editorial-grain {
+  background-image: radial-gradient(rgba(240, 239, 233, 0.045) 0.65px, transparent 0.65px);
+  background-size: 18px 18px;
+}
+
+/* Scroll reveal */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1), transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-item,
+  .reveal-item.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .animate-slow-drift {
+    animation: none !important;
+  }
+}
+
+@keyframes slowDrift {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-6px) rotate(1.5deg); }
+}
+
+.animate-slow-drift {
+  animation: slowDrift 9s ease-in-out infinite;
+}

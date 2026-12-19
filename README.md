@@ -1,22 +1,39 @@
-# Sagar Maheshwari — Portfolio
+# Sagar Maheshwari — Developer Portfolio
 
-A responsive, single-page portfolio built with plain HTML, CSS, and JavaScript.
+Editorial React + TypeScript + Vite + Tailwind CSS developer portfolio built around a central 2024–present chronology, open-source contribution candidates, project architecture case studies, skills, and competitive programming snapshots.
 
-## Run locally
-
-Open `index.html` in a browser, or serve the directory:
+## 1. Install dependencies
 
 ```bash
-python -m http.server 8000
+npm install
 ```
 
-Then visit `http://localhost:8000`.
+## 2. Run the development server
 
-## Before publishing
+```bash
+npm run dev
+```
 
-- Verify the project descriptions and status labels.
-- Add direct repository/demo links to each project card when those URLs are ready.
-- Add a current resume PDF if you want a downloadable resume link.
-- Confirm the LinkedIn and X profile URLs.
+## 3. Build for production
 
-The site intentionally uses no build step or JavaScript framework.
+```bash
+npm run build
+```
+
+To preview the production bundle locally:
+
+```bash
+npm run preview
+```
+
+## 4. Deploy
+
+- **Vercel / Netlify:** Connect the repository (or upload `dist/`), set build command to `npm run build`, and output directory to `dist`.
+- **GitHub Pages:** Build with `npm run build` and publish `dist/` via GitHub Actions.
+
+## Before publishing — checklist
+
+- Replace `linkedinUrl` in `src/data/portfolioData.ts` with your verified LinkedIn profile URL.
+- Confirm your preferred public contact email in `src/data/portfolioData.ts`.
+- Verify exact PR numbers and merge states for the open-source contribution cards in `src/data/portfolioData.ts`.
+- Confirm optional/editable skills (`TypeScript`, `Docker`) and direct repository links for `MathClub Backend`, `Bengaluru Flood Mapping`, `KickBegin`, and `LDCT Reconstruction`.
