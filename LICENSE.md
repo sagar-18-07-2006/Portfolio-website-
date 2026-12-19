@@ -1,4 +1,4 @@
-Copyright © 2024 Sagar Maheshwari
+Copyright © 2026 Sagar Maheshwari
 
 All Rights Reserved.
 
@@ -13,7 +13,7 @@ You may not:
 Violation of these terms may result in civil and/or criminal penalties.
 
 To request permission for use, please contact:
-sagarmaheshwari.work@gmail.com
+sagarmaheshwari650@gmail.com
 
 By accessing, downloading, or using any part of this software, you agree to be bound by these terms.
 

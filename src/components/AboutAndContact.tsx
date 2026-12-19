@@ -80,7 +80,7 @@ export function ContactAndFooter() {
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 border border-line bg-obsidian px-5 py-3 font-mono text-xs uppercase tracking-[0.14em] text-bone hover:border-sand/60"
               >
-                LinkedIn (Editable)
+                LinkedIn 
               </a>
 
               <a
