@@ -55,17 +55,30 @@ function ProjectCard({ project }: { project: ProjectItem }) {
             />
           </button>
 
-          {project.repoUrl && (
-            <a
-              href={project.repoUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.14em] text-bone hover:text-sand"
-            >
-              GitHub
-              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </a>
-          )}
+          <div className="flex items-center gap-3">
+            {project.repoUrl && (
+              <a
+                href={project.repoUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.14em] text-bone hover:text-sand"
+              >
+                GitHub
+                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+            )}
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 font-mono text-[11px] uppercase tracking-[0.14em] text-sand hover:text-bone"
+              >
+                Live
+                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+            )}
+          </div>
         </div>
 
         {open && (

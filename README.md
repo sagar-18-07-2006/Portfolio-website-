@@ -36,4 +36,4 @@ npm run preview
 - Replace `linkedinUrl` in `src/data/portfolioData.ts` with your verified LinkedIn profile URL.
 - Confirm your preferred public contact email in `src/data/portfolioData.ts`.
 - Verify exact PR numbers and merge states for the open-source contribution cards in `src/data/portfolioData.ts`.
-- Confirm optional/editable skills (`TypeScript`, `Docker`) and direct repository links for `MathClub Backend`, `Bengaluru Flood Mapping`, `KickBegin`, and `LDCT Reconstruction`.
+- Confirm optional/editable skills (`TypeScript`, `Docker`) and direct repository links for `MathClub Backend`, `Floodmap`, `National E-Hospital`, and `LDCT Reconstruction`.

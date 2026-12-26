@@ -33,6 +33,7 @@ export interface ProjectItem {
   architectureNotes: string[];
   caveat: string;
   repoUrl?: string;
+  liveUrl?: string;
   diagramType: 'nestjs' | 'sar' | 'fullstack' | 'ldct';
 }
 
@@ -235,8 +236,8 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     diagramType: 'nestjs',
   },
   {
-    id: 'bengaluru-flood-mapping',
-    title: 'Bengaluru Flood Mapping',
+    id: 'floodmap',
+    title: 'Floodmap',
     category: 'Geospatial Prototype',
     statusLabel: 'Research Prototype',
     shortDescription:
@@ -250,25 +251,26 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
       'Deterministic geospatial pipeline — not an AI flood prediction model.',
     ],
     caveat: 'Prototype only; not an AI-based forecasting system.',
-    repoUrl: 'https://github.com/sagar-18-07-2006',
+    liveUrl: 'https://flood-map-red.vercel.app/',
     diagramType: 'sar',
   },
   {
-    id: 'kickbegin',
-    title: 'KickBegin',
-    category: 'Full-Stack & CI/CD',
-    statusLabel: 'Project',
+    id: 'national-e-hospital',
+    title: 'National E-Hospital',
+    category: 'Healthcare Web Application',
+    statusLabel: 'React Project',
     shortDescription:
-      'Software project pairing a PostgreSQL-backed service layer with frontend integration, automated testing, and CI/CD delivery workflows.',
+      'A React-based national e-hospital interface focused on accessible healthcare workflows and a responsive user experience.',
     contribution:
-      'Backend/frontend integration, relational schema work, and CI/CD pipeline checks.',
-    stack: ['PostgreSQL', 'Backend API', 'Frontend', 'CI/CD', 'Testing'],
+      'Frontend implementation, responsive interface development, and deployment of the hospital web experience.',
+    stack: ['React', 'JavaScript', 'HTML', 'CSS', 'Vercel'],
     architectureNotes: [
-      'Structured around repeatable build, test, and deployment automation.',
-      'Inspect repository commit history before attaching specific release claims.',
+      'Organizes healthcare service screens for clear navigation and practical interaction.',
+      'Uses a responsive frontend structure for desktop and mobile presentation.',
     ],
-    caveat: 'Add direct repository URL and verified release notes prior to public launch.',
-    repoUrl: 'https://github.com/sagar-18-07-2006',
+    caveat: 'Project details are kept focused on the implemented interface and public repository.',
+    repoUrl: 'https://github.com/sagar-18-07-2006/National-E-Hospital-In-react',
+    liveUrl: 'https://national-e-hospital.vercel.app/',
     diagramType: 'fullstack',
   },
   {
